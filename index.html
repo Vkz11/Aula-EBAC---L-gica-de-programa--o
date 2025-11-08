@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Adivinhação</title>
+    <script src="funcionalidade.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Jodo de Adivinhação</h1>
+        <h3>Como o jogo funciona?</h3>
+        <ul>
+            <li>Você deve escolher um número aleatório entre 0 e 100</li>
+            <li>Possui 10 tentativas</li>
+            <li>A cada tentativa, uma dica será mostrada abaixo informando se o valor que você chutou está acima ou abaixo</li>
+        </ul>
+    </header>
+
+    <section>
+        <img src="balao.png" alt="balão de Pensamento" id="balao">
+        <h2>Advinhe o número</h2>
+        <input type="number" id="numeroDigitado"><br>
+
+        <button type="button" onclick="verificarTentativas()">enviar</button>
+
+        <p id="resultado1"></p>
+        <p id="dica"> Dica: </p>
+        <p id="tentativas1"> tentativas restantes: 10</p>
+    </section>
+
+    <img src="kuromi.png" alt="kuromi" id="kuromi">
+
+    
+</body>
+</html>
